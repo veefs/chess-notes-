@@ -28,7 +28,7 @@ async function getTVGames() {
     data?.blitz?.gameId,
     data?.rapid?.gameId,
     data?.classical?.gameId,
-  ].filter(Boolean);
+  ];
 }
 
 async function fetchPGN(gameId) {
